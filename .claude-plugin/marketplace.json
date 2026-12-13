@@ -1,15 +1,14 @@
 {
   "metadata": {
-    "description": "Read company reports, draft bills and sales invoices, and ask Jasmine questions."
+    "description": "Read reports and draft bills and sales invoices. Google Gemini writes replies when you ask Jasmine."
   },
   "name": "counto-public-plugins",
   "owner": {
-    "name": "Xion.AI Pte Ltd",
-    "url": "https://counto.sg/"
+    "name": "Xion AI Pte Ltd"
   },
   "plugins": [
     {
-      "description": "Read company reports, draft bills and sales invoices, and ask Jasmine questions.",
+      "description": "Read reports and draft bills and sales invoices. Google Gemini writes replies when you ask Jasmine.",
       "name": "counto-public",
       "source": "./plugins/counto-public"
     }

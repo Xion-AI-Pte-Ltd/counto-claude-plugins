@@ -4,12 +4,18 @@ Connect your Counto account and choose the companies you want to use in Claude. 
 
 With your confirmation and the required Counto permissions, Claude can create and edit bill drafts, submit bills for review, return eligible bills to Draft, and create or edit Sales Hub invoice drafts. Complete bill approval and payment, or invoice approval and sending, in Counto.
 
-Ask Jasmine a question about your selected company and continue the same saved conversation with a follow-up. Sending a message saves a turn and may consume Counto credits.
+## Who answers Jasmine questions?
 
-In Claude Code, use `/mcp` to authenticate the Counto connection. Start with `/counto-public:counto-context` for company workflows or `/counto-public:ask-jasmine` for Jasmine.
+When you ask Jasmine a question, Claude sends it to Jasmine, the finance assistant operated by VibeBooks Pte. Ltd. Jasmine uses another AI model, Google Gemini, to write the answer. Google operates Gemini. Depending on the question, Jasmine may also use GPT models operated by OpenAI to plan how to answer it. Jasmine saves the conversation so you can ask follow-up questions. Messages may use existing Counto credits.
+
+## Help and privacy
+
+[Documentation](https://github.com/Xion-AI-Pte-Ltd/counto-claude-plugins/tree/main/plugins/counto-public) · [Website](https://counto.sg/)
+
+If a company is missing, check your Counto permissions and the companies you selected during sign-in. If you can read records but cannot save drafts, check write consent and company permissions.
 
 [Counto support](https://counto.sg/contact/) · [Privacy policy](https://mycounto.com/privacy) · [Terms of service](https://mycounto.com/terms)
 
 ## License and service access
 
-The plugin configuration, skills and documentation are free to use under the [MIT License](LICENSE). Xion.AI reserves rights to the Counto logo and trademarks. Using the hosted service requires an authorized Counto account. Your subscription and usage charges apply under the [Counto terms of service](https://mycounto.com/terms).
+The plugin configuration, skills and documentation are free to use under the [MIT License](LICENSE). Xion.AI Pte Ltd reserves rights to the Counto logo and trademarks. Using the hosted service requires an authorized Counto account. Your subscription and usage charges apply under the [Counto terms of service](https://mycounto.com/terms).
