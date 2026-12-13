@@ -1,0 +1,13 @@
+{
+  "mcpServers": {
+    "counto-hermes-prod": {
+      "oauth": {
+        "callbackPort": 43829,
+        "clientId": "counto-claude-public-prod",
+        "scopes": "hermes:read hermes:write"
+      },
+      "type": "http",
+      "url": "https://mcp.xion.ai/mcp"
+    }
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "author": {
+    "name": "Xion.AI Pte Ltd",
+    "url": "https://counto.sg/"
+  },
+  "description": "Read company records and reports, draft and review bills, and ask Jasmine questions.",
+  "homepage": "https://counto.sg/",
+  "keywords": [
+    "counto",
+    "accounting",
+    "reports",
+    "jasmine"
+  ],
+  "license": "MIT",
+  "name": "counto-public",
+  "privacyPolicyUrl": "https://mycounto.com/privacy",
+  "version": "1.0.2"
+}

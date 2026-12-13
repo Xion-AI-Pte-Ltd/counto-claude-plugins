@@ -1,0 +1,17 @@
+{
+  "metadata": {
+    "description": "Read company records and reports, draft and review bills, and ask Jasmine questions."
+  },
+  "name": "counto-public-plugins",
+  "owner": {
+    "name": "Xion.AI Pte Ltd",
+    "url": "https://counto.sg/"
+  },
+  "plugins": [
+    {
+      "description": "Read company records and reports, draft and review bills, and ask Jasmine questions.",
+      "name": "counto-public",
+      "source": "./plugins/counto-public"
+    }
+  ]
+}
