@@ -3,7 +3,9 @@
     "name": "Xion.AI Pte Ltd",
     "url": "https://counto.sg/"
   },
-  "description": "Read company records and reports, draft and review bills, and ask Jasmine questions.",
+  "description": "Read company reports, draft bills and sales invoices, and ask Jasmine questions.",
+  "displayName": "Counto",
+  "documentationUrl": "https://github.com/Xion-AI-Pte-Ltd/counto-claude-plugins/tree/main/plugins/counto-public",
   "homepage": "https://counto.sg/",
   "keywords": [
     "counto",
@@ -14,5 +16,6 @@
   "license": "MIT",
   "name": "counto-public",
   "privacyPolicyUrl": "https://mycounto.com/privacy",
+  "repository": "https://github.com/Xion-AI-Pte-Ltd/counto-claude-plugins",
   "version": "1.0.2"
 }
