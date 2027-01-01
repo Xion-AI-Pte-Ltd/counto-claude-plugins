@@ -2,7 +2,9 @@
 
 Connect your Counto account and choose the companies you want to use in Claude. Ask “Show my Counto companies” to get started. Select a company before asking for a report, unpaid bills, sales invoices, or Vault document metadata. Generating a financial report can update balances or queue ledger repairs.
 
-With your confirmation and the required Counto permissions, Claude can create and edit bill drafts, submit bills for review, return eligible bills to Draft, and create or edit Sales Hub invoice drafts. Complete bill approval and payment, or invoice approval and sending, in Counto.
+With your confirmation and the required Counto permissions, Claude can create and edit bill drafts, submit bills for review and return eligible bills to Draft. Complete bill approval and payment in Counto.
+
+For Sales Hub, ask Jasmine to review changes to invoices, quotations, manual receipts, products, inventory or subscriptions. Check each preview before confirming or cancelling it. Invoice approval and sending each require their own review. Confirming a draft does not approve or send it.
 
 ## Who answers Jasmine questions?
 

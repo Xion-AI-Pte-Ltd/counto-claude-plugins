@@ -2,7 +2,7 @@
   "author": {
     "name": "Xion AI Pte Ltd"
   },
-  "description": "Read reports and draft bills and sales invoices. Google Gemini writes replies when you ask Jasmine.",
+  "description": "Read reports, draft bills and review Sales Hub invoices, quotes, receipts, products, stock and subscriptions with Jasmine. Google Gemini writes replies when you ask Jasmine.",
   "displayName": "Counto",
   "keywords": [
     "counto",
@@ -12,5 +12,5 @@
   ],
   "license": "MIT",
   "name": "counto-public",
-  "version": "1.0.3"
+  "version": "1.0.4"
 }
