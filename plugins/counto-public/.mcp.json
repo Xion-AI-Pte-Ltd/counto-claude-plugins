@@ -7,7 +7,7 @@
         "scopes": "hermes:read hermes:write"
       },
       "type": "http",
-      "url": "https://mcp.${COUNTO_DOMAIN:-mycounto.com}/mcp"
+      "url": "https://mcp.mycounto.com/mcp"
     }
   }
 }
